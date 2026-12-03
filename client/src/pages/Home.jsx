@@ -67,7 +67,7 @@ const WHY_CARDS = [
   },
   {
     title: 'Target-Size Compression',
-    desc: 'Specify an exact KB or MB limit and let PageSmith automatically tune DPI and quality.',
+    desc: 'Specify an exact KB or MB limit and let PDFSmith automatically tune DPI and quality.',
     tone: 'bg-emerald-50/80 border-emerald-200/70 text-emerald-700 dark:bg-emerald-950/30 dark:border-emerald-900/50 dark:text-emerald-300',
     icon: (
       <>
@@ -147,7 +147,7 @@ export default function Home() {
             </span>
             <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.12] dark:text-white">
               Simplify Your PDF Tasks with{' '}
-              <span className="text-violet-600 dark:text-violet-400">PageSmith</span>
+              <span className="text-violet-600 dark:text-violet-400">PDFSmith</span>
             </h1>
             <p className="mt-4 max-w-xl text-base text-slate-600 dark:text-slate-400">
               All the tools you&apos;ll need to be more productive and work smarter with documents —
@@ -396,11 +396,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Choose PageSmith? */}
+      {/* Why Choose PDFSmith? */}
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
-            Why Choose <span className="text-violet-600 dark:text-violet-400">PageSmith?</span>
+            Why Choose <span className="text-violet-600 dark:text-violet-400">PDFSmith?</span>
           </h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
             Fast, transparent, and built with privacy at the core.

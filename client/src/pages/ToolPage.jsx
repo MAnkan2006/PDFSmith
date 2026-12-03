@@ -43,7 +43,7 @@ export default function ToolPage({ id }) {
   useEffect(() => {
     if (tool) {
       updateDocumentSeo(
-        `${tool.name} — PageSmith`,
+        `${tool.name} — PDFSmith`,
         `${tool.desc}. ${tool.server ? 'Uploaded files are deleted right after processing.' : 'Runs locally in your browser.'}`
       );
     }
