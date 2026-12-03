@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { BrowserRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { TOOLS } from './tools.config.js';
 import Home from './pages/Home.jsx';
@@ -18,10 +18,13 @@ const NAV_ITEMS = [
 
 function ScrollToTop({ onNavigate }) {
   const { pathname } = useLocation();
+  const onNavigateRef = useRef(onNavigate);
+  onNavigateRef.current = onNavigate;
+
   useEffect(() => {
     window.scrollTo(0, 0);
-    onNavigate?.();
-  }, [pathname, onNavigate]);
+    onNavigateRef.current?.();
+  }, [pathname]);
   return null;
 }
 
